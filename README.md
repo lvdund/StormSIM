@@ -4,6 +4,8 @@ A **UE** and **gNodeB** emulator for testing, validating, and benchmarking **5G 
 
 > **Release phase:** StormSim is currently being prepared for release, so it is **distributed as a Docker image only**. The source code in this repository is not yet complete and cannot be built from here.
 
+<img width="2128" height="952" alt="image" src="https://github.com/user-attachments/assets/e5ff4a64-0239-4f0b-82db-077966381612" />
+
 ## Requirements
 
 - A Linux host with Docker
